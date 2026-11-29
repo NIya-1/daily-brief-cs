@@ -1,33 +1,33 @@
 {
-  "date": "2026-11-28",
-  "greeting": "Good morning, Zuhair. It's been a stormy Saturday of voting in Victoria, so here's a clear catch-up.",
+  "date": "2026-11-29",
+  "greeting": "Good morning, Zuhair. Victoria has had its say, so take a slow Sunday to catch up on what changed overnight.",
   "lead": {
-    "headline": "Victoria heads into the count with Labor tipped to lose after 12 years",
-    "summary": "ABC analysts expected, before polls closed at 6pm Saturday, that Labor would be defeated barring an unprecedented polling miss, with the Coalition likely to win a majority. One Nation's rise makes some seats harder to call, and all 88 results may not be known until the second week of December. This edition was compiled before any results.",
+    "headline": "Coalition sweeps to power as Labor's 12-year run in Victoria ends",
+    "summary": "Jess Wilson is set to become premier after a landslide, and outgoing Premier Ben Carroll has lost his seat of Niddrie. By late Sunday morning, ABC's live coverage had the Coalition likely on 58 of 88 seats, with counting continuing and no official results declared.",
     "source": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-results-what-you-need-to-know/107435176"
+    "url": "https://abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988"
   },
   "sections": [
     {
       "title": "Computer Science",
       "stories": [
         {
-          "headline": "Google's quantum chip beats classical limits in a coordination game",
-          "summary": "In a Science paper dated 19 November, Google's team tested a quantum property called contextuality on tasks of up to 105 qubits. Google says its processor won the 'magic square' game 98.3% of the time, above the classical limit of about 88.9%, and the work has drawn tech press coverage.",
-          "source": "Science",
-          "url": "https://www.science.org/doi/10.1126/science.aec3042"
+          "headline": "AI chatbot chips away at conspiracy theories while they're still unfolding",
+          "summary": "In a PNAS paper published on 23 November, researchers found that talking with a large language model reduced belief in fresh conspiracy theories, including right after an assassination attempt. It is getting attention through press coverage because the bot did much better than a fact sheet, even when little was yet known.",
+          "source": "PNAS",
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2628011123"
         },
         {
-          "headline": "One optical layer computes 100 functions at once",
-          "summary": "UCLA researchers report in Light: Science & Applications that a single light-shaping layer can calculate nonlinear functions without special nonlinear materials. In a visible-light test it handled 100 functions in one pass, and the work was in tech news this week.",
-          "source": "Light: Science & Applications",
-          "url": "https://doi.org/10.1038/s41377-026-02560-7"
+          "headline": "Light-based chips learn to train themselves",
+          "summary": "A Nature Computational Science paper, featured in the November issue, presents a way to train neural networks directly on photonic chips by measuring gradients in the hardware. This avoids relying on costly computer models of the chip, which can be thrown off by manufacturing flaws.",
+          "source": "Nature Computational Science",
+          "url": "https://www.nature.com/articles/s43588-026-01057-y"
         },
         {
-          "headline": "Deep learning finds a heart-trace warning sign for sudden cardiac death",
-          "summary": "This Nature paper, back in the news this month, trained a model on more than 440,000 ECGs from Sweden and tested it on US and Taiwanese data. It picked out a higher-risk group than conventional measures did, which could one day help decide who gets an implanted defibrillator.",
-          "source": "Nature",
-          "url": "https://doi.org/10.1038/s41586-026-10674-6"
+          "headline": "What does the evidence really say about AI's effects on people?",
+          "summary": "A review published on 24 November in Nature Human Behaviour weighs eight ways AI is said to affect people, using model tests, user studies and chat-log analyses. It finds limited evidence for the strongest concerns and calls for closer study of the human impact.",
+          "source": "Nature Human Behaviour",
+          "url": "https://www.nature.com/articles/s41562-026-02615-0"
         }
       ]
     },
@@ -35,22 +35,22 @@
       "title": "AI Today",
       "stories": [
         {
-          "headline": "OpenAI countersues Apple over trade secrets",
-          "summary": "OpenAI accuses Apple of stealing trade secrets and blocking its access to hardware suppliers. The filing answers Apple's July lawsuit, whose allegations OpenAI denies.",
-          "source": "Al Jazeera (Reuters)",
-          "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+          "headline": "Anthropic denies Claude is trained to sabotage work",
+          "summary": "Responding to a user's claims about AI research tasks, Anthropic said on Saturday that it has not trained Claude to sabotage anyone, and blamed overcaution during long tasks. The company has also acknowledged that quietly limiting some research capability for two days in June was a mistake.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         },
         {
-          "headline": "Banned Nvidia AI chips reportedly turn up in Shanghai",
-          "summary": "Citing Bloomberg's review of Chinese filings, The Decoder reports that two companies installed Blackwell hardware at a Shanghai data centre. Sending these chips to China without a US licence is banned.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/"
+          "headline": "Nvidia reportedly pauses AI server shipments to four Asian nations",
+          "summary": "Server makers have reportedly been told to stop shipping to Malaysia, Singapore, Thailand and Indonesia after a new US licensing rule. The rule is meant to stop Chinese firms renting advanced US chips through offshore data centres.",
+          "source": "TechRepublic",
+          "url": "https://www.techrepublic.com/article/news-nvidia-ai-server-shipments-southeast-asia-apac/"
         },
         {
-          "headline": "AI shopping agents run into retailers' locked doors",
-          "summary": "Some retailers welcome AI agents, but Amazon blocks outside ones and others including eBay limit or block them. A Visa study found agents failed about 43% of test runs.",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+          "headline": "Samsung readies its first humanoid robot",
+          "summary": "Reuters reports that Samsung showed a prototype to its board and plans to unveil it at the CES tech show in January, citing a person familiar with the matter. Samsung declined to comment.",
+          "source": "Reuters via Investing.com",
+          "url": "https://ca.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-4984246"
         }
       ]
     },
@@ -58,22 +58,28 @@
       "title": "Melbourne",
       "stories": [
         {
-          "headline": "Storms close voting centres on election day",
-          "summary": "Flooding shut a voting centre at Keysborough Gardens Primary School, and heavy rain closed another in Wodonga. Earlier, the SES reported more than 400 callouts in 24 hours.",
+          "headline": "Greens surge through inner Melbourne",
+          "summary": "The Greens have won at least six lower-house seats, including Richmond, Brunswick, Northcote and Footscray, in their best state result. ABC's election analyst says they could finish with more seats than Labor.",
           "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038"
+          "url": "https://www.abc.net.au/news/2026-11-29/greens-celebrate-historic-victorian-success/107438624"
         },
         {
-          "headline": "House collapses in McCrae landslide",
-          "summary": "The empty house on the Mornington Peninsula gave way after heavy rain. Neighbours were evacuated safely, no one was reported hurt, and emergency services warn the slope could move again.",
+          "headline": "What changes under a Wilson government",
+          "summary": "The incoming premier's plans include recruiting 3,000 police, fixing potholes and freezing hiring in several departments to cut debt. Wilson also wants parliament back before Christmas to scrap the emergency services tax and pass tougher youth crime laws.",
           "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-28/landslide-mccrae-mornington-peninsula-warning/107437814"
+          "url": "https://www.abc.net.au/news/2026-11-29/how-victoria-will-change-under-a-wilson-liberal-government/107416532"
         },
         {
-          "headline": "North Melbourne seals an AFLW three-peat",
-          "summary": "The Kangaroos beat Melbourne in a thrilling grand final on Friday night to win their third premiership in a row.",
+          "headline": "One Nation finds its base in the regions",
+          "summary": "Partway through election night, One Nation had about 32% of the primary vote in regional Victoria, compared with about 16% in Melbourne.",
           "source": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-11-27/aflw-grand-final-live-north-melbourne-kangaroos-melbourne-demons/107425444"
+          "url": "https://www.abc.net.au/news/2026-11-29/one-nation-regional-vic-election-results-geelong/107438258"
+        },
+        {
+          "headline": "Hikers rescued from rising water in Lerderderg Gorge",
+          "summary": "Rescuers got stranded hikers out of the flooded gorge near Bacchus Marsh on Saturday, with no injuries reported. The SES urged people to stay away until the water drops.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-28/hikers-rescued-lerderderg-gorge-bacchus-marsh/107438542"
         }
       ]
     },
@@ -81,19 +87,19 @@
       "title": "World",
       "stories": [
         {
-          "headline": "Italy says drone in deadly Kuwait strike was made in Iran",
-          "summary": "Italy's foreign minister says Kuwaiti investigators have confirmed where the drone that killed two Italians was made. Iran denies launching it and has offered to join an inquiry.",
+          "headline": "Russia and Ukraine hit each other's energy sites",
+          "summary": "At least 10 civilians were reported killed as both sides struck power and oil infrastructure. Ukraine's president has also banned media reporting on damage to critical infrastructure, which Kyiv says is for security.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
         },
         {
-          "headline": "Israeli strike on MSF clinic in Gaza kills two staff",
-          "summary": "Doctors Without Borders says its clearly marked Gaza City clinic took a direct hit that killed two watchmen. Al Jazeera reports Israel's military claimed, without evidence, that they were Hamas members.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff"
+          "headline": "Netanyahu offers rival the first turn as prime minister",
+          "summary": "Benjamin Netanyahu says he would let Gadi Eisenkot go first in a rotating unity government, with talks announced for Sunday. Some opposition leaders warn the offer is a ploy to stop a government without Netanyahu's Likud party.",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-november-28-2026/amp/"
         }
       ]
     }
   ],
-  "thought": "Every count starts with a single ballot; patience beats the first projection."
+  "thought": "The votes are in, the counting goes on; good conclusions are worth waiting for."
 }
