@@ -1,1 +1,105 @@
-{"date":"2026-12-06","greeting":"Good morning, Zuhair. A big week for cryptography and a new government in Victoria — here is what matters today.","lead":{"headline":"Anthropic unveils theoretical algorithm that could break post-quantum encryption","summary":"Anthropic says unreleased Claude models found a theoretical quantum attack on two post-quantum encryption standards, ML-KEM and ML-DSA. The company stresses it poses no practical threat today because it needs hardware that does not exist, but cryptographers are watching for refinements.","source":"Al Jazeera","url":"https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"},"sections":[{"title":"Computer Science","stories":[{"headline":"Multi-LLM systems exhibit robust semantic collapse","summary":"Published in Nature Machine Intelligence, the study shows that closed loops of language models keep growing their vocabulary while their underlying meaning narrows toward a few attractors, and none of the interventions tested fixed it. It is drawing attention on social media as a warning for multi-agent AI designs.","source":"Nature Machine Intelligence","url":"https://doi.org/10.1038/s42256-026-01345-2"}]},{"title":"AI Today","stories":[{"headline":"What's going on with AI and Internet encryption?","summary":"Nature's news team explains the week of rumours, the Anthropic quantum algorithm and the growing calls to move quickly to post-quantum cryptography.","source":"Nature","url":"https://www.nature.com/articles/d41586-026-03989-x"},{"headline":"No, Anthropic didn't break encryption — but cryptographers are still worried","summary":"A level-headed look at why the result lives in theory for now, and why researchers fear that someone could make the algorithm more efficient.","source":"Live Science","url":"https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried"},{"headline":"Explained: how AI could become a threat to encryption","summary":"MIT Technology Review breaks down what the AI-found attack means for the cryptography protecting the web.","source":"MIT Technology Review","url":"https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption"}]},{"title":"Melbourne","stories":[{"headline":"Pregnant woman and unborn baby killed in suspected street-race crash","summary":"An 18-year-old Doveton man has been charged with dangerous driving causing death after the Narre Warren crash that killed 33-year-old Sayera Zaki and her unborn child. He is due in court on Tuesday.","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-06/victoria-police-charges-fatal-crash-narre-warren/107466854"},{"headline":"Police believe rock that killed bus driver may have fallen from a truck","summary":"Police are searching for a white truck and want dashcam footage after a 63-year-old bus driver died when struck by a rock at Donnybrook, in Melbourne's north.","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-05/vic-police-look-for-truck-after-donnybrook-fatal/107465410"},{"headline":"Fire truck catches alight at Clayton station","summary":"A fire truck burned at a station in Melbourne's south-east overnight; crews contained it in about 10 minutes and the union called it a damning indictment of the former government.","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106"},{"headline":"Premier Jess Wilson's new cabinet sworn in","summary":"Victoria's new Coalition ministry has taken office, with the final lower house make-up still to be confirmed next week and the Greens settling in as the opposition.","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-04/victoria-election-live-results-votes/107459440"}]},{"title":"World","stories":[{"headline":"Spain's conservatives win election and are set to govern with the far right","summary":"The People's Party won the snap election but needs Vox, which surged, to form a government; the new parliament meets on 23 December.","source":"Euronews","url":"https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"},{"headline":"British spy chief warns of AI's catastrophic risks and cyber disruption","summary":"The head of the UK's intelligence service told the Doha Forum that AI is speeding up conflict and eroding trust, and called for a global agreement.","source":"Manila Times","url":"https://manilatimes.net/2026/12/06/world/americas-emea/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/2484369"}]}],"thought":"Security is a process, not a product — and the process never ends."}
+{
+ "date": "2026-12-07",
+ "greeting": "Good morning, Zuhair. Grab a coffee, it's a big Monday for AI and for Victorian politics.",
+ "lead": {
+  "headline": "Has AI just cracked Internet encryption? Scientists weigh the rumours",
+  "summary": "Nature reports on a rumoured AI-driven result that appears to affect cryptography used across the Internet, and on how researchers are reacting. US agencies have said they see no immediate, widespread threat, but the episode is adding urgency to post-quantum upgrades.",
+  "source": "Nature",
+  "url": "https://www.nature.com/articles/d41586-026-03875-6"
+ },
+ "sections": [
+  {
+   "title": "Computer Science",
+   "stories": [
+    {
+     "headline": "Multi-LLM systems show robust 'semantic collapse'",
+     "summary": "Published in Nature Machine Intelligence, this study finds that groups of interacting large language models drift toward collapsed, less original content, reopening the old question of whether machines can originate new ideas. It is drawing attention as autonomous multi-agent generation becomes common.",
+     "source": "Nature Machine Intelligence",
+     "url": "https://www.nature.com/articles/s42256-026-01345-2"
+    },
+    {
+     "headline": "Multimodal LLMs converge on a human-like geometry of emotion",
+     "summary": "A Nature Machine Intelligence paper shows that large language models, especially multimodal ones, organise abstract emotion concepts in ways that resemble human judgements. This matters for trustworthy AI because emotion is subjective and context-dependent.",
+     "source": "Nature Machine Intelligence",
+     "url": "https://www.nature.com/articles/s42256-026-01338-1"
+    },
+    {
+     "headline": "AI and the future of public opinion research",
+     "summary": "Nature's Perspective examines how generative AI is reshaping every stage of survey research and whether synthetic respondents could replace real people. It sits among this week's most-read Nature computer science pieces.",
+     "source": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11396-5"
+    }
+   ]
+  },
+  {
+   "title": "AI Today",
+   "stories": [
+    {
+     "headline": "NSA weighs security clearances for sensitive AI cryptography work",
+     "summary": "Following the encryption-related AI disclosures, US officials are reportedly considering clearances for researchers working on this sensitive area.",
+     "source": "Unite.AI",
+     "url": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/"
+    },
+    {
+     "headline": "OpenAI model's claimed proof could close a century-old maths question",
+     "summary": "The Decoder reports that an OpenAI model may have settled a problem open for over a hundred years, if the claimed proof holds up under checking.",
+     "source": "The Decoder",
+     "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+    },
+    {
+     "headline": "Nvidia delays its quarterly filing as it probes its CEO's affairs",
+     "summary": "CNBC reports Nvidia missed an SEC deadline for its 10-Q, worrying investors while scrutiny of Jensen Huang continues.",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+    }
+   ]
+  },
+  {
+   "title": "Melbourne",
+   "stories": [
+    {
+     "headline": "Top takeaways from the historic Victorian election",
+     "summary": "A Liberal landslide, a Labor wipe-out and growing support for One Nation and the Greens have other parties studying the result.",
+     "source": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-06/top-takeaways-from-historic-victorian-election/107461682"
+    },
+    {
+     "headline": "New Premier orders review of Suburban Rail Loop",
+     "summary": "Premier Jess Wilson has announced that Sir Rod Eddington will lead a review of the first stage of the controversial rail project.",
+     "source": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924"
+    },
+    {
+     "headline": "Mental health funding was quietly deferred, documents show",
+     "summary": "Internal documents reveal the former Labor government hid a decision to defer promised mental health support funding in the 2024 budget.",
+     "source": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-07/victorian-mental-health-housing-support-funding-deferred/107463970"
+    },
+    {
+     "headline": "Two men stabbed in Deer Park car park",
+     "summary": "Police are searching for up to six offenders after a confrontation in a Deer Park car park on Sunday night left two men injured.",
+     "source": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-07/two-men-stabbed-in-deer-park-carpark-confrontation/107468502"
+    }
+   ]
+  },
+  {
+   "title": "World",
+   "stories": [
+    {
+     "headline": "Eisenkot set to replace Netanyahu as Israel's prime minister",
+     "summary": "Analysts expect the change to bring a sea-change in Israel's foreign policy and its relationship with the United States.",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/israel/gadi-eisenkot-us-israel-relations-rcna612976"
+    },
+    {
+     "headline": "Spain's right wins election, with big implications for Europe",
+     "summary": "The People's Party emerged as the leading party in Spain's election, a result watched closely across Europe.",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928"
+    }
+   ]
+  }
+ ],
+ "thought": "The best way to predict the future is to invent it. — Alan Kay"
+}
