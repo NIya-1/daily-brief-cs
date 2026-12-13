@@ -1,105 +1,19 @@
-{
- "date": "2026-12-07",
- "greeting": "Good morning, Zuhair. Grab a coffee, it's a big Monday for AI and for Victorian politics.",
- "lead": {
-  "headline": "Has AI just cracked Internet encryption? Scientists weigh the rumours",
-  "summary": "Nature reports on a rumoured AI-driven result that appears to affect cryptography used across the Internet, and on how researchers are reacting. US agencies have said they see no immediate, widespread threat, but the episode is adding urgency to post-quantum upgrades.",
-  "source": "Nature",
-  "url": "https://www.nature.com/articles/d41586-026-03875-6"
- },
- "sections": [
-  {
-   "title": "Computer Science",
-   "stories": [
-    {
-     "headline": "Multi-LLM systems show robust 'semantic collapse'",
-     "summary": "Published in Nature Machine Intelligence, this study finds that groups of interacting large language models drift toward collapsed, less original content, reopening the old question of whether machines can originate new ideas. It is drawing attention as autonomous multi-agent generation becomes common.",
-     "source": "Nature Machine Intelligence",
-     "url": "https://www.nature.com/articles/s42256-026-01345-2"
-    },
-    {
-     "headline": "Multimodal LLMs converge on a human-like geometry of emotion",
-     "summary": "A Nature Machine Intelligence paper shows that large language models, especially multimodal ones, organise abstract emotion concepts in ways that resemble human judgements. This matters for trustworthy AI because emotion is subjective and context-dependent.",
-     "source": "Nature Machine Intelligence",
-     "url": "https://www.nature.com/articles/s42256-026-01338-1"
-    },
-    {
-     "headline": "AI and the future of public opinion research",
-     "summary": "Nature's Perspective examines how generative AI is reshaping every stage of survey research and whether synthetic respondents could replace real people. It sits among this week's most-read Nature computer science pieces.",
-     "source": "Nature",
-     "url": "https://www.nature.com/articles/s41586-026-11396-5"
-    }
-   ]
-  },
-  {
-   "title": "AI Today",
-   "stories": [
-    {
-     "headline": "NSA weighs security clearances for sensitive AI cryptography work",
-     "summary": "Following the encryption-related AI disclosures, US officials are reportedly considering clearances for researchers working on this sensitive area.",
-     "source": "Unite.AI",
-     "url": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/"
-    },
-    {
-     "headline": "OpenAI model's claimed proof could close a century-old maths question",
-     "summary": "The Decoder reports that an OpenAI model may have settled a problem open for over a hundred years, if the claimed proof holds up under checking.",
-     "source": "The Decoder",
-     "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
-    },
-    {
-     "headline": "Nvidia delays its quarterly filing as it probes its CEO's affairs",
-     "summary": "CNBC reports Nvidia missed an SEC deadline for its 10-Q, worrying investors while scrutiny of Jensen Huang continues.",
-     "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
-    }
-   ]
-  },
-  {
-   "title": "Melbourne",
-   "stories": [
-    {
-     "headline": "Top takeaways from the historic Victorian election",
-     "summary": "A Liberal landslide, a Labor wipe-out and growing support for One Nation and the Greens have other parties studying the result.",
-     "source": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-06/top-takeaways-from-historic-victorian-election/107461682"
-    },
-    {
-     "headline": "New Premier orders review of Suburban Rail Loop",
-     "summary": "Premier Jess Wilson has announced that Sir Rod Eddington will lead a review of the first stage of the controversial rail project.",
-     "source": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924"
-    },
-    {
-     "headline": "Mental health funding was quietly deferred, documents show",
-     "summary": "Internal documents reveal the former Labor government hid a decision to defer promised mental health support funding in the 2024 budget.",
-     "source": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-07/victorian-mental-health-housing-support-funding-deferred/107463970"
-    },
-    {
-     "headline": "Two men stabbed in Deer Park car park",
-     "summary": "Police are searching for up to six offenders after a confrontation in a Deer Park car park on Sunday night left two men injured.",
-     "source": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-07/two-men-stabbed-in-deer-park-carpark-confrontation/107468502"
-    }
-   ]
-  },
-  {
-   "title": "World",
-   "stories": [
-    {
-     "headline": "Eisenkot set to replace Netanyahu as Israel's prime minister",
-     "summary": "Analysts expect the change to bring a sea-change in Israel's foreign policy and its relationship with the United States.",
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/world/israel/gadi-eisenkot-us-israel-relations-rcna612976"
-    },
-    {
-     "headline": "Spain's right wins election, with big implications for Europe",
-     "summary": "The People's Party emerged as the leading party in Spain's election, a result watched closely across Europe.",
-     "source": "NBC News",
-     "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928"
-    }
-   ]
-  }
- ],
- "thought": "The best way to predict the future is to invent it. — Alan Kay"
-}
+{"date":"2026-12-13","greeting":"Good morning, Zuhair. Here's a quiet Sunday read to start your day.",
+"lead":{"headline":"Huge blasts at Serbian explosives factory kill at least 11 and injure more than 1,600","summary":"A chain of explosions at the Prva Iskra plant in Baric, southwest of Belgrade, killed at least 11 people and injured well over a thousand, with homes damaged nearby. The cause is unconfirmed, and officials have not ruled out an accident, technical failure or sabotage.","source":"ABC News (Australia)","url":"https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"},
+"sections":[
+{"title":"Computer Science","stories":[
+{"headline":"Multi-LLM loops suffer 'semantic collapse'","summary":"Published in Nature Machine Intelligence, the study finds that when several language models talk to each other in a closed loop, their vocabulary keeps growing while the range of meanings shrinks. Thirteen fixes were tried and none reliably restored diversity, which is drawing attention in the AI community. The link goes to the authors' arXiv version of the paper; I could not find the publisher page.","source":"Nature Machine Intelligence / arXiv","url":"https://arxiv.org/pdf/2605.17193"},
+{"headline":"NeurIPS 2026 announces its Best Paper Awards","summary":"The NeurIPS conference, held this week in Sydney, named five Best Papers and four runners-up from its peer-reviewed programme. Winners include work on similarity metrics for neural representations, and the awards are closely watched across the field.","source":"NeurIPS Blog","url":"https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/"},
+{"headline":"Sejnowski-Hinton Prize goes to the catastrophic-forgetting paper","summary":"NeurIPS honoured the elastic weight consolidation paper, which showed how neural networks can learn new tasks without erasing old ones. The paper has been cited more than 50,000 times, making it one of the most influential in continual learning.","source":"NeurIPS Blog","url":"https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/"}]},
+{"title":"AI Today","stories":[
+{"headline":"Time names Anthropic's Dario Amodei Person of the Year","summary":"Time picked Anthropic's chief executive for 2026, citing his role in the AI race and his open talk of its risks. The pick follows Anthropic's Nasdaq listing last month.","source":"The Next Web","url":"https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"},
+{"headline":"Anthropic revises its catastrophic misalignment risk rating","summary":"Anthropic updated its own assessment of catastrophic AI misalignment risk, moving it from very low to low. The daily AI roundup also covers other lab news from the same day.","source":"AI Weekly","url":"https://aiweekly.co/ai-news-today/edition/2026-12-11"},
+{"headline":"Nvidia study finds memory-safety bugs in AI-written CUDA kernels","summary":"Nvidia researchers tested eight AI models on a GPU kernel benchmark and found that about 5.9% of the 2,876 kernels that passed tests still had memory-safety violations.","source":"The Neuron","url":"https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"}]},
+{"title":"Melbourne","stories":[
+{"headline":"Melbourne sewerage lease likely to need law reform, experts say","summary":"Experts say Premier Jess Wilson's plan to lease Melbourne's sewerage system for 90 years may need changes to the Water Act, and it is unclear whether it counts as privatisation under the state constitution. Labor, the Greens and One Nation oppose it.","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-11/jess-wilson-sewerage-privatisation-plan-one-nation/107471024"},
+{"headline":"Victorian government expands Royal Commission into the Big Build","summary":"The Wilson government has released changes to widen the Royal Commission into the state's Big Build infrastructure program, saying it will leave no stone unturned.","source":"Premier of Victoria","url":"https://www.premier.vic.gov.au/expanded-royal-commission-get-bottom-labors-corrupted-big-build"}]},
+{"title":"World","stories":[
+{"headline":"Puigdemont returns to Spain after nine years in exile","summary":"Catalan separatist leader Carles Puigdemont landed in Barcelona and was not arrested, after the warrant against him was withdrawn. He plans to unveil a new push for Catalan independence next week.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"},
+{"headline":"Serbia factory blast: what we know so far","summary":"Serbia has declared three days of mourning after the Baric explosions. The factory director says the first blast was in a drying facility, and investigators are still working out the cause.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"}]}
+],
+"thought":"Slow is smooth, and smooth is fast."}
