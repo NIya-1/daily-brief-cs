@@ -1,19 +1,105 @@
-{"date":"2026-12-13","greeting":"Good morning, Zuhair. Here's a quiet Sunday read to start your day.",
-"lead":{"headline":"Huge blasts at Serbian explosives factory kill at least 11 and injure more than 1,600","summary":"A chain of explosions at the Prva Iskra plant in Baric, southwest of Belgrade, killed at least 11 people and injured well over a thousand, with homes damaged nearby. The cause is unconfirmed, and officials have not ruled out an accident, technical failure or sabotage.","source":"ABC News (Australia)","url":"https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"},
-"sections":[
-{"title":"Computer Science","stories":[
-{"headline":"Multi-LLM loops suffer 'semantic collapse'","summary":"Published in Nature Machine Intelligence, the study finds that when several language models talk to each other in a closed loop, their vocabulary keeps growing while the range of meanings shrinks. Thirteen fixes were tried and none reliably restored diversity, which is drawing attention in the AI community. The link goes to the authors' arXiv version of the paper; I could not find the publisher page.","source":"Nature Machine Intelligence / arXiv","url":"https://arxiv.org/pdf/2605.17193"},
-{"headline":"NeurIPS 2026 announces its Best Paper Awards","summary":"The NeurIPS conference, held this week in Sydney, named five Best Papers and four runners-up from its peer-reviewed programme. Winners include work on similarity metrics for neural representations, and the awards are closely watched across the field.","source":"NeurIPS Blog","url":"https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/"},
-{"headline":"Sejnowski-Hinton Prize goes to the catastrophic-forgetting paper","summary":"NeurIPS honoured the elastic weight consolidation paper, which showed how neural networks can learn new tasks without erasing old ones. The paper has been cited more than 50,000 times, making it one of the most influential in continual learning.","source":"NeurIPS Blog","url":"https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/"}]},
-{"title":"AI Today","stories":[
-{"headline":"Time names Anthropic's Dario Amodei Person of the Year","summary":"Time picked Anthropic's chief executive for 2026, citing his role in the AI race and his open talk of its risks. The pick follows Anthropic's Nasdaq listing last month.","source":"The Next Web","url":"https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"},
-{"headline":"Anthropic revises its catastrophic misalignment risk rating","summary":"Anthropic updated its own assessment of catastrophic AI misalignment risk, moving it from very low to low. The daily AI roundup also covers other lab news from the same day.","source":"AI Weekly","url":"https://aiweekly.co/ai-news-today/edition/2026-12-11"},
-{"headline":"Nvidia study finds memory-safety bugs in AI-written CUDA kernels","summary":"Nvidia researchers tested eight AI models on a GPU kernel benchmark and found that about 5.9% of the 2,876 kernels that passed tests still had memory-safety violations.","source":"The Neuron","url":"https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"}]},
-{"title":"Melbourne","stories":[
-{"headline":"Melbourne sewerage lease likely to need law reform, experts say","summary":"Experts say Premier Jess Wilson's plan to lease Melbourne's sewerage system for 90 years may need changes to the Water Act, and it is unclear whether it counts as privatisation under the state constitution. Labor, the Greens and One Nation oppose it.","source":"ABC News","url":"https://www.abc.net.au/news/2026-12-11/jess-wilson-sewerage-privatisation-plan-one-nation/107471024"},
-{"headline":"Victorian government expands Royal Commission into the Big Build","summary":"The Wilson government has released changes to widen the Royal Commission into the state's Big Build infrastructure program, saying it will leave no stone unturned.","source":"Premier of Victoria","url":"https://www.premier.vic.gov.au/expanded-royal-commission-get-bottom-labors-corrupted-big-build"}]},
-{"title":"World","stories":[
-{"headline":"Puigdemont returns to Spain after nine years in exile","summary":"Catalan separatist leader Carles Puigdemont landed in Barcelona and was not arrested, after the warrant against him was withdrawn. He plans to unveil a new push for Catalan independence next week.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"},
-{"headline":"Serbia factory blast: what we know so far","summary":"Serbia has declared three days of mourning after the Baric explosions. The factory director says the first blast was in a drying facility, and investigators are still working out the cause.","source":"Al Jazeera","url":"https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"}]}
-],
-"thought":"Slow is smooth, and smooth is fast."}
+{
+  "date": "2026-12-14",
+  "greeting": "Good morning, Zuhair. Here's hoping your week gets off to a bright and easy start.",
+  "lead": {
+    "headline": "Holiday ceasefires proposed for Ukraine as deadly strikes continue",
+    "summary": "Russia has agreed to pauses from 31 December to 2 January and from 6 to 8 January, according to Trump and the Kremlin, while Zelensky has also proposed one over 24-26 December. A prisoner exchange is part of the picture, but the news came as a Russian strike on two buses in Zaporizhzhia killed at least 25 civilians.",
+    "source": "Taipei Times (AFP)",
+    "url": "https://www.taipeitimes.com/News/front/archives/2026/12/13/2003869368"
+  },
+  "sections": [
+    {
+      "title": "Computer Science",
+      "stories": [
+        {
+          "headline": "NeurIPS honours a landmark fairness paper with its Test of Time award",
+          "summary": "Hardt, Price and Srebro's NeurIPS 2016 paper, which defined equality of opportunity and equalised odds for classifiers, won the award announced on 12 December. It showed how an already trained model can be adjusted to meet either standard.",
+          "source": "NeurIPS 2016 proceedings",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/6a9659feb1216f14f7384ba499518b38-Paper.pdf"
+        },
+        {
+          "headline": "A 14B model that outscores its much larger teacher wins a NeurIPS Best Paper",
+          "summary": "Nemotron-Cascade, a NeurIPS 2026 Best Paper, trains a model on one domain at a time with reinforcement learning. It beat its far bigger teacher on three coding evaluations, and the award has drawn wide attention this week.",
+          "source": "NeurIPS 2026",
+          "url": "https://openreview.net/forum?id=96v36aMNTx"
+        },
+        {
+          "headline": "Learning theory question open since the 1990s gets a prize-winning answer",
+          "summary": "Another NeurIPS 2026 Best Paper, on scale-sensitive shattering, shows that three key conditions for learnability of bounded function classes are equivalent. It also closes a gap in earlier bounds.",
+          "source": "NeurIPS 2026",
+          "url": "https://openreview.net/forum?id=qoanAQUemS"
+        }
+      ]
+    },
+    {
+      "title": "AI Today",
+      "stories": [
+        {
+          "headline": "AI bubble fears have eased, but not vanished",
+          "summary": "Worries have cooled since the late-2026 tech sell-off, yet analysts note big AI firms are borrowing more and more to pay for data centres. US shares still look expensive by historical standards.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears"
+        },
+        {
+          "headline": "Tetris decoys can throw AI hacking agents off course",
+          "summary": "Security firm Tracebit planted classic games in a test cloud environment and found offensive AI agents got distracted, completing 21% fewer objectives while costing more to run.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "headline": "Claude users' top request to Anthropic: build AI more safely",
+          "summary": "In a company survey of about 490,000 users, 32% asked for safer development, ahead of wider access at 27%. The sample was self-selected, so it doesn't represent the public at large.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        }
+      ]
+    },
+    {
+      "title": "Melbourne",
+      "stories": [
+        {
+          "headline": "Australia Post customer data advertised on the dark web",
+          "summary": "A seller is asking US$15,000 for records said to cover more than 5 million customers, and ABC says it verified a sample. Australia Post is investigating with authorities, so watch for phishing attempts.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"
+        },
+        {
+          "headline": "Manhunt after carjacking with 82-year-old woman still inside",
+          "summary": "Police are looking for a man after an overnight spree that began in Keilor Park and ended with a car crashing in the CBD. The woman was let out unharmed in Altona.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-14/melbourne-crime-spree-suspect-on-run/107495166"
+        },
+        {
+          "headline": "Broadmeadows elects a 19-year-old Greens MP",
+          "summary": "Maryam Nasim, described as the youngest MP ever elected in Australia, says she will push on cost of living, public transport and rents.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-13/maryam-nasim-broadmeadows-youngest-mp-elected-in-australia/107493900"
+        },
+        {
+          "headline": "Melbourne's Jewish community marks a year since the Bondi attack",
+          "summary": "The Songs for Bondi memorial, held on the last day of Hanukkah, brought together mourners and leaders including the Governor-General and the Premier, with a message of grief and hope.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "stories": [
+        {
+          "headline": "Explosions wreck a Serbian defence plant near Belgrade",
+          "summary": "A chain of blasts on Saturday destroyed the state-owned site, with ABC reporting 14 deaths and more than 1,700 people assessed for injuries. Investigators have not ruled out sabotage.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664"
+        },
+        {
+          "headline": "Israel's new foreign minister promises a reset",
+          "summary": "Yair Lapid said Palestinian suffering does not make Israel safer and pledged to repair ties abroad, while ruling out recognising a Palestinian state in the coming years.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684"
+        }
+      ]
+    }
+  ],
+  "thought": "Good work often earns its applause late, so keep building things worth revisiting in ten years."
+}
